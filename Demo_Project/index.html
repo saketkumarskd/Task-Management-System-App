@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Register Page -->
+    <div id="registerPage" class="page active">
+      <h1>Sign Up</h1>
+      <div class="error" id="registerError"></div>
+      <div class="success" id="registerSuccess"></div>
+      <div class="input-box">
+        <input type="text" id="regName" placeholder="Name">
+        <input type="email" id="regEmail" placeholder="Email">
+        <input type="password" id="regPassword" placeholder="Password (min 3 chars)">
+        <button onclick="register()">Sign Up</button>
+      </div>
+      <p class="switch-link" onclick="showPage('loginPage')">Already have an account? Login</p>
+    </div>
+
+    <!-- Login Page -->
+    <div id="loginPage" class="page">
+      <h1>Login</h1>
+      <div class="error" id="loginError"></div>
+      <div class="success" id="loginSuccess"></div>
+      <div class="input-box">
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Password">
+        <button onclick="login()">Login</button>
+      </div>
+      <p class="switch-link" onclick="showPage('registerPage')">Don't have an account? Sign Up</p>
+    </div>
+
+    <!-- Task Page -->
+    <div id="taskPage" class="page">
+      <h1>Task Management System</h1>
+      <div class="welcome" id="welcomeUser"></div>
+      <div class="input-group">
+        <input type="text" id="taskInput" placeholder="Add a new task">
+        <button onclick="addTask()">Add</button>
+      </div>
+      <ul id="taskList"></ul>
+      <p class="status" id="taskStatus">0 Task Remaining</p>
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
